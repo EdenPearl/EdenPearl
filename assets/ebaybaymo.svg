@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480">
+  <rect width="100%" height="100%" fill="#c25a44" />
+  <rect x="40" y="40" width="1120" height="400" rx="20" fill="#eeb79e" />
+  <text x="80" y="120" font-size="48" fill="#7a2b1a" font-family="Arial">eBaybayMo — Screenshot</text>
+  <text x="80" y="180" font-size="20" fill="#7a2b1a" font-family="Arial">Marketplace, product listings and merch</text>
+</svg>
