@@ -18,37 +18,21 @@ I'm a recent **Bachelor of Science in Computer Science** graduate from **Bohol I
 
 **Selected Projects**
 
-- bAIguhit – AI-Powered Baybayin Handwriting Recognition Learning Platform  
-	• Developed a web-based gamified learning platform providing real-time AI feedback on handwritten Baybayin characters.  
-	• Built with React frontend, Flask API for AI inference, MobileNetV2 models (trained on ~19,600 images).  
-	• Live: [https://baiguhit.bisubilar.org/](https://baiguhit.bisubilar.org/)  
-	[![Visit bAIguhit](https://img.shields.io/badge/Live-Open-brightgreen?style=flat-square&logo=google-chrome)](https://baiguhit.bisubilar.org/)
+**Selected Projects**
 
-![bAIguhit screenshot 1](assets/1.jpg)
+- bAIguhit — AI-Powered Baybayin Handwriting Recognition Learning Platform
+  - Web-based gamified learning platform that gives real-time AI feedback on handwritten Baybayin characters.
+  - Tech: React frontend, Flask API for AI inference, MobileNetV2 (trained on ~19,600 images)
+  - Live: https://baiguhit.bisubilar.org/
 
-- bAIguhit – AI-Powered Baybayin Handwriting Recognition Learning Platform  
-	• Developed a web-based gamified learning platform providing real-time AI feedback on handwritten Baybayin characters.  
-	• Built with React frontend, Flask API for AI inference, MobileNetV2 models (trained on ~19,600 images).  
-	• Live: [https://baiguhit.bisubilar.org/](https://baiguhit.bisubilar.org/)  
-	[![Visit bAIguhit](https://img.shields.io/badge/Live-Open-brightgreen?style=flat-square&logo=google-chrome)](https://baiguhit.bisubilar.org/)
+  <a href="assets/1.jpg"><img src="assets/1.jpg" alt="bAIguhit" width="800" /></a>
 
-![bAIguhit screenshot 2](assets/2.jpg)
+- eBaybayMo — Web & Mobile Marketplace
+  - Campus marketplace with user profiles, shopping cart, order processing, and secure checkout.
+  - Tech: React, Node.js, SQL (stored procedures for automation)
+  - Live: https://ebaybaymo.bisubilar.org/
 
-- eBaybayMo – Web & Mobile Marketplace  
-	• Full-stack campus marketplace with user profiles, shopping cart, order processing, and secure checkout.  
-	• Implemented DB logic with stored procedures to automate cart updates and order processing.  
-	• Live: [https://ebaybaymo.bisubilar.org/](https://ebaybaymo.bisubilar.org/)  
-	[![Visit eBaybayMo](https://img.shields.io/badge/Live-Open-brightgreen?style=flat-square&logo=google-chrome)](https://ebaybaymo.bisubilar.org/)
-
-![eBaybayMo screenshot](assets/3.jpg)
-
----
-
-**Summary**
-
-- Degree: Bachelor of Science in Computer Science — Bohol Island State University – Bilar Campus
-- Strong foundations: REST APIs, SQL, authentication, state management, responsive UI
-- AI/ML: Model integration with Flask APIs, MobileNetV2 optimizations
+  <a href="assets/3.jpg"><img src="assets/3.jpg" alt="eBaybayMo" width="800" /></a>
 
 ---
 
